@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(0 60 60)">
+<path fill="none" stroke="#FFB638" stroke-width="7" d="M60 5V12"/>
+</g>
+<g transform="rotate(30 60 60)">
+<path fill="none" stroke="#FFB638" stroke-width="7" d="M60 5V12"/>
+</g>
+<g transform="rotate(60 60 60)">
+<path fill="none" stroke="#FFB638" stroke-width="7" d="M60 5V12"/>
+</g>
+<g transform="rotate(90 60 60)">
+<path fill="none" stroke="#FFB638" stroke-width="7" d="M60 5V12"/>
+</g>
+<g transform="rotate(120 60 60)">
+<path fill="none" stroke="#FFB638" stroke-width="7" d="M60 5V12"/>
+</g>
+<g transform="rotate(150 60 60)">
+<path fill="none" stroke="#FFB638" stroke-width="7" d="M60 5V12"/>
+</g>
+<g transform="rotate(180 60 60)">
+<path fill="none" stroke="#FFB638" stroke-width="7" d="M60 5V12"/>
+</g>
+<g transform="rotate(210 60 60)">
+<path fill="none" stroke="#FFB638" stroke-width="7" d="M60 5V12"/>
+</g>
+<g transform="rotate(240 60 60)">
+<path fill="none" stroke="#FFB638" stroke-width="7" d="M60 5V12"/>
+</g>
+<g transform="rotate(270 60 60)">
+<path fill="none" stroke="#FFB638" stroke-width="7" d="M60 5V12"/>
+</g>
+<g transform="rotate(300 60 60)">
+<path fill="none" stroke="#FFB638" stroke-width="7" d="M60 5V12"/>
+</g>
+<g transform="rotate(330 60 60)">
+<path fill="none" stroke="#FFB638" stroke-width="7" d="M60 5V12"/>
+</g>
+<circle fill="#F9A331" cx="60" cy="62" r="40"/>
+<circle fill="#FFD24A" cx="60" cy="59" r="40"/>
+<g transform="translate(60 59) scale(0.96) translate(-60 -60)">
+<ellipse fill="#392847" cx="39" cy="60" rx="4.2" ry="5.8"/>
+<circle fill="#FFF" cx="37.9" cy="58" r="1.5"/>
+<ellipse fill="#FF998E" cx="34" cy="69" rx="6.5" ry="3.6"/>
+<g transform="translate(120) scale(-1 1)">
+<ellipse fill="#392847" cx="39" cy="60" rx="4.2" ry="5.8"/>
+<circle fill="#FFF" cx="37.9" cy="58" r="1.5"/>
+<ellipse fill="#FF998E" cx="34" cy="69" rx="6.5" ry="3.6"/>
+</g>
+<path fill="none" stroke="#392847" stroke-width="3.6" d="M54 63q6 9 12 0"/>
+</g>
+<g transform="translate(35 39)">
+<path fill="none" stroke="#FFFFFF" stroke-width="4" d="M0 0q2-5 7-7"/>
+</g>
+</svg>

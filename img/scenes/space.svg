@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(32 33) scale(0.82)">
+<path fill="#FFFDF5" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+</g>
+<g transform="translate(68 18) scale(0.54)">
+<path fill="#FFFDF5" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+</g>
+<g transform="translate(207 22) scale(0.88)">
+<path fill="#FFFDF5" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+</g>
+<g transform="translate(182 46) scale(0.46)">
+<path fill="#FFFDF5" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+</g>
+<g transform="translate(56 57) scale(0.6)">
+<path fill="#FFFDF5" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+</g>
+<g transform="translate(193 72) scale(0.65)">
+<path fill="#FFFDF5" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+</g>
+<circle fill="#FFFDF5" cx="16" cy="52" r="2"/>
+<circle fill="#FFFDF5" cx="183" cy="19" r="1.7"/>
+<circle fill="#FFFDF5" cx="50" cy="14" r="1.5"/>
+<circle fill="#FFFDF5" cx="64" cy="80" r="2"/>
+<circle fill="#FFFDF5" cx="155" cy="27" r="1.6"/>
+<circle fill="#FFFDF5" cx="225" cy="43" r="2"/>
+<g transform="translate(218 80) scale(0.74)">
+<path fill="#FFD24A" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+</g>
+<g transform="translate(33 82) scale(0.75)">
+<path fill="#FFD24A" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+</g>
+<g transform="translate(64 102) scale(0.62)">
+<path fill="#FFFDF5" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+</g>
+<g transform="translate(152 109) scale(0.54)">
+<path fill="#FFFDF5" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+</g>
+<g transform="rotate(-25 50 28)">
+<path fill="none" stroke="#FFECAF" stroke-width="3" d="M39 30h32"/>
+<path transform="translate(19 10) scale(.33)" fill="#FFD24A" d="M54 14Q60 2 66 14L79 39L107 43Q119 45 110 55L90 75L94 103Q96 115 84 109L60 96L36 109Q24 115 26 103L30 75L10 55Q1 45 13 43L41 39Z"/>
+</g>
+</svg>
