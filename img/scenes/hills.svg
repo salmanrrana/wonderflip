@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(-8 22) scale(1.04)">
+<path fill="#FFFFFF" d="M0 20Q-1 7 12 9C13 -5 36 -7 39 7Q54 5 54 17Q68 17 64 26H4Q0 26 0 20"/>
+</g>
+<g transform="translate(178 14) scale(0.78)">
+<path fill="#FFFFFF" d="M0 20Q-1 7 12 9C13 -5 36 -7 39 7Q54 5 54 17Q68 17 64 26H4Q0 26 0 20"/>
+</g>
+<path fill="#A4BDE2" d="M0 85L37 26L110 108L191 32L240 90V120H0Z"/>
+<path fill="#FFFDF5" d="M19 55L37 26L66 58L44 50L39 57L28 49ZM174 48L191 32L209 53L191 48L186 53Z"/>
+<path fill="#ADE482" d="M0 86 Q58 53 151 94Q212 60 240 76V120H0Z"/>
+<path fill="#77CE8D" d="M0 95Q61 103 132 88Q205 73 240 100V120H0Z"/>
+<path fill="#63BF89" d="M0 102Q100 80 171 105Q196 92 240 95V120H0Z"/>
+<path fill="none" stroke="#4CAA72" stroke-width="2" d="M52 110l-3-4m6 4l1-4m128-4l3-5m0 6l4-3"/>
+<g transform="translate(21 104) scale(0.8)">
+<g transform="rotate(0)">
+<ellipse fill="#FFFDF5" cx="0" cy="5" rx="3.6" ry="5"/>
+</g>
+<g transform="rotate(72)">
+<ellipse fill="#FFFDF5" cx="0" cy="5" rx="3.6" ry="5"/>
+</g>
+<g transform="rotate(144)">
+<ellipse fill="#FFFDF5" cx="0" cy="5" rx="3.6" ry="5"/>
+</g>
+<g transform="rotate(216)">
+<ellipse fill="#FFFDF5" cx="0" cy="5" rx="3.6" ry="5"/>
+</g>
+<g transform="rotate(288)">
+<ellipse fill="#FFFDF5" cx="0" cy="5" rx="3.6" ry="5"/>
+</g>
+<circle fill="#FFC537" cx="0" cy="0" r="3.9"/>
+</g>
+<g transform="translate(208 100) scale(0.7)">
+<g transform="rotate(0)">
+<ellipse fill="#FFFDF5" cx="0" cy="5" rx="3.6" ry="5"/>
+</g>
+<g transform="rotate(72)">
+<ellipse fill="#FFFDF5" cx="0" cy="5" rx="3.6" ry="5"/>
+</g>
+<g transform="rotate(144)">
+<ellipse fill="#FFFDF5" cx="0" cy="5" rx="3.6" ry="5"/>
+</g>
+<g transform="rotate(216)">
+<ellipse fill="#FFFDF5" cx="0" cy="5" rx="3.6" ry="5"/>
+</g>
+<g transform="rotate(288)">
+<ellipse fill="#FFFDF5" cx="0" cy="5" rx="3.6" ry="5"/>
+</g>
+<circle fill="#FFC537" cx="0" cy="0" r="3.9"/>
+</g>
+<g transform="translate(223 110) scale(0.5)">
+<g transform="rotate(0)">
+<ellipse fill="#FFFDF5" cx="0" cy="5" rx="3.6" ry="5"/>
+</g>
+<g transform="rotate(72)">
+<ellipse fill="#FFFDF5" cx="0" cy="5" rx="3.6" ry="5"/>
+</g>
+<g transform="rotate(144)">
+<ellipse fill="#FFFDF5" cx="0" cy="5" rx="3.6" ry="5"/>
+</g>
+<g transform="rotate(216)">
+<ellipse fill="#FFFDF5" cx="0" cy="5" rx="3.6" ry="5"/>
+</g>
+<g transform="rotate(288)">
+<ellipse fill="#FFFDF5" cx="0" cy="5" rx="3.6" ry="5"/>
+</g>
+<circle fill="#FFC537" cx="0" cy="0" r="3.9"/>
+</g>
+</svg>

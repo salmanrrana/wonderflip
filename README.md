@@ -2,7 +2,7 @@
 
 **Flip a card, find a friend, learn a thing.**
 
-A memory matching game for **ages 3–5** — real scientists, dinosaurs, planets,
+A memory matching game for **ages 3–5** with farm friends, toys, shapes, bedtime, real scientists, dinosaurs, planets,
 animals, bugs, tools, vehicles, weather, numbers, letters, colors, ocean animals,
 fruit and vegetables — plus a
 **big kid shelf for ages 5+** with world flags, state flags, landmarks,
@@ -11,11 +11,20 @@ instruments, explorers, birds and sports on much larger boards.
 Every time a child finds a pair, a **fact card appears in the side panel** —
 deliberately placed away from the play area so it never covers the cards or
 interrupts the tapping. The card shows the picture, a short label, and one
-warm, concrete fact, read aloud in a natural voice.
+warm, concrete fact. Tap a matched picture to hear its name again or
+choose **Say it again** to hear the fact as well.
+
+Each round earns a star. Three stars win a sticker and a **full-screen show**
+for that adventure. A giraffe gallops past, fish swim over a reef, or the
+flags from the last round ripple in the breeze. Open **My stickers** to
+replay a show. A pale sticker starts its adventure. The book remembers the
+best star count per adventure in this browser, or just for this session if
+local storage is unavailable.
 
 ## Run it
 
-No build step, no dependencies, no network calls at runtime.
+No build step or runtime dependencies. Fonts, artwork and video are served
+locally. Some optional system voices may use the network.
 
 ```bash
 cd wonderflip
@@ -30,8 +39,18 @@ Add a level id to the URL to jump straight in: `…:8899/#dinosaurs`.
 
 ## The levels
 
-Two shelves. **First adventures** are the gentle ones; **big kid challenges**
-start where those finish and run on a much wider board.
+### Little starters — ages 3–5
+
+| Level | Cards | What children can try |
+|---|---|---|
+| Farm Friends | 9 | Copy an animal sound or movement |
+| Toy Box | 9 | Roll, stack, bounce and pretend |
+| Shapes | 9 | Count corners and trace outlines |
+| Bedtime | 9 | Name familiar things from a bedtime routine |
+
+Start with two pairs, then three, then four. All nine pictures appear once
+as pairs in a game. **Peek** on either younger shelf reveals the hidden
+cards until the child picks one or taps Peek again.
 
 ### First adventures — ages 3–5
 
@@ -68,7 +87,7 @@ Three rounds that grow gently: 3 pairs (3 × 2), 4 pairs (4 × 2), 6 pairs (4 ×
 
 Three bigger rounds: 6 pairs (4 × 3), 8 pairs (4 × 4), 10 pairs (5 × 4).
 
-On both shelves cards are drawn from a shuffled pool, so nothing repeats until
+On all three shelves cards are drawn from a shuffled pool, so nothing repeats until
 everything has appeared.
 
 World Flags includes similar designs for a closer-looking challenge. Each flag
@@ -96,7 +115,10 @@ of the badge. Colors only help identify a card after it has been flipped.
   its written name and an object emoji, and the palette separates hues by
   lightness as well, so it works for a colourblind child.
 - **Soft feedback everywhere** — chimes made with WebAudio (no audio files),
-  confetti, star stamps, progress pips.
+  a small spray of theme stickers, and progress markers. Each adventure
+  has its own melody, cheer and ending. The shows play once and have a
+  replay button. Reduced motion keeps a still scene and disables flips,
+  shakes and particle animations.
 - **Sound can be muted** from the home screen or in-game.
 - `prefers-reduced-motion` is respected; the layout is responsive down to
   phone width. `Esc` returns to the level picker.
@@ -116,11 +138,13 @@ of the badge. Colors only help identify a card after it has been flipped.
 ## Files
 
 ```
-index.html        markup: home screen, game screen, trophy screen
+index.html        home screen, sticker book, board and celebrations
 style.css         all styling and animation
 js/speech.js      voice selection, chunking, gesture unlock
-js/levels.js      the level registry and the two round ladders
-js/game.js        routing, board, sound, confetti
+js/levels.js      the level registry and three round ladders
+js/game.js        routing, board, sound and saved stars
+js/finale.js      animated scenes and silent video playback
+img/finales/      local clips, stills and landscapes loaded only for shows
 data/*.js         card data, one file per level
 img/<level>/      photos 640×640, or flag SVGs
 CREDITS.md        full image attribution
@@ -156,17 +180,22 @@ tap check stays separate as `npm run test:browser`; install Chromium once with
 {
   id: 'mylevel', title: 'My Level', emoji: '🌟',
   blurb: 'One short line',
+  art: ['badges/my-icon', 'meadow', '#ACDEFF'],
+  cheer: 'You found it!', finale: 'Here comes the parade!', melody: '023425',
   theme: ['#2E9E5B', '#8FD14F'],   // tints the whole level
   kind: 'photo',                   // 'photo' | 'flag' | 'illustration' | 'glyph' | 'swatch'
   items: MYLEVEL,
-  tier: 'little'                   // 'little' (3→6 pairs) | 'big' (6→10)
+  tier: 'little'                   // 'starter' (2→4) | 'little' (3→6) | 'big' (6→10)
 }
 ```
 
 4. For `kind: 'photo'`, drop square images at `img/mylevel/<id>.jpg`; for
    `kind: 'flag'` or `'illustration'`, drop `img/mylevel/<id>.svg`
    (shown whole, never cropped). Illustrations use a plain white mat.
-5. Run `node tools/check_levels.js`.
+5. Add a unique sticker SVG under `img/`, choose a background from
+   `img/scenes/`, and add the show's drawing code in `js/finale.js`.
+   The digits in `melody` select notes from the game's scale.
+6. Run `npm run check:fast` and `npm run test:browser`.
 
 A `tier` of `'big'` needs at least 10 cards, since its last round deals 10
 pairs. To set a level's own ladder, give it `rounds: [{pairs, cols, rows}, …]`

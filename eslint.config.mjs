@@ -21,10 +21,12 @@ export default [
     languageOptions: {
       globals: {
         ANIMALS: "readonly",
+        BEDTIME: "readonly",
         BIRDS: "readonly",
         COLORS: "readonly",
         DINOSAURS: "readonly",
         EXPLORERS: "readonly",
+        FARM: "readonly",
         FLAGS_USA: "readonly",
         FLAGS_WORLD: "readonly",
         FRUIT: "readonly",
@@ -36,8 +38,10 @@ export default [
         OCEAN: "readonly",
         PLANETS: "readonly",
         SCIENTISTS: "readonly",
+        SHAPES: "readonly",
         SPORTS: "readonly",
         TOOLS: "readonly",
+        TOYS: "readonly",
         VEHICLES: "readonly",
         VEGETABLES: "readonly",
         WEATHER: "readonly",
@@ -56,6 +60,7 @@ export default [
       globals: {
         LEVELS: "readonly",
         LEVEL_BY_ID: "readonly",
+        FINALE: "readonly",
         Voice: "readonly",
       },
     },

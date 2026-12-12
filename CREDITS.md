@@ -1,9 +1,10 @@
 # Image credits
 
-Every image in this game is either public domain or under a Creative
-Commons licence that permits reuse.
+Wonderflip's starter cards, scenery illustrations and hand-drawn sticker icons
+are original SVGs. The other pictures and videos are public domain or used
+under the Creative Commons licenses listed below.
 
-Photographs were cropped square (subject-centred) and resized to 640 × 640.
+Card photographs were cropped square (subject-centred) and resized to 640 × 640.
 The flag levels — **World Flags** and **State Flags** — are the exception:
 they ship uncropped SVGs from Commons and the country-flags collection. A flag
 cropped to a square stops being that flag, and the shapes that make one
@@ -29,6 +30,31 @@ Every image is stored in this repository. Nothing is hotlinked, so the game
 keeps working with no network and no card can ever break.
 
 Original images retrieved July 2026; expanded flags and illustrated levels retrieved September 2026.
+
+## Full-screen celebrations
+
+The five silent MP4 clips in `img/finales/` are short excerpts from the
+following works on Wikimedia Commons. Each excerpt was scaled to 1280 × 720,
+adjusted for brightness and saturation, and encoded at 24 frames per second.
+Each accompanying WebP still comes from its clip. The landscape photographs
+were resized and converted to WebP. These adaptations are distributed under
+the corresponding licenses in the table.
+
+| Theme or background | Source | Creator | License |
+|---|---|---|---|
+| Animals | [Le galop de la girafe](https://commons.wikimedia.org/wiki/File:Le_galop_de_la_girafe.webm) | Thierry Dugnolle | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| Farm Friends | [Horses running in a pasture](https://commons.wikimedia.org/wiki/File:Horses_running_in_a_pasture.webm) | Field of Dreams | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| Bugs | [Monarchs flying and sipping](https://commons.wikimedia.org/wiki/File:Monarchs_flying_and_sipping.webm) | Dennis.insect.filmer | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Ocean Animals | [Tropical Fish Banner Fish on Coral Reef](https://commons.wikimedia.org/wiki/File:Tropical_Fish_Banner_Fish_on_Coral_Reef.webm) | underwatercam | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| Birds | [Gulls Over River](https://commons.wikimedia.org/wiki/File:Gulls_Over_River.webm) | CoderAnimeshPathak | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Clouds | [Blue-skies-cumulus-clouds](https://commons.wikimedia.org/wiki/File:Blue-skies-cumulus-clouds.jpg) | Cbuske46 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Hills | [Rolling green hills](https://commons.wikimedia.org/wiki/File:Rolling_green_hills.jpg) | ShakataGaNai | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+
+## Fonts
+
+The Latin variable fonts [Baloo 2](fonts/baloo-2-LICENSE.txt) and
+[Nunito](fonts/nunito-LICENSE.txt) are bundled from Fontsource under the
+SIL Open Font License 1.1. The links lead to the license and copyright notices.
 
 ---
 

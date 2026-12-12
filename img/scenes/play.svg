@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(32 33) scale(0.82)">
+<path fill="#FFFDF5" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+</g>
+<g transform="translate(68 18) scale(0.54)">
+<path fill="#FFFDF5" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+</g>
+<g transform="translate(207 22) scale(0.88)">
+<path fill="#FFFDF5" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+</g>
+<g transform="translate(182 46) scale(0.46)">
+<path fill="#FFFDF5" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+</g>
+<g transform="translate(56 57) scale(0.6)">
+<path fill="#FFFDF5" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+</g>
+<g transform="translate(193 72) scale(0.65)">
+<path fill="#FFFDF5" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10"/>
+</g>
+<circle fill="#FFFDF5" cx="16" cy="52" r="2"/>
+<circle fill="#FFFDF5" cx="183" cy="19" r="1.7"/>
+<circle fill="#FFFDF5" cx="50" cy="14" r="1.5"/>
+<circle fill="#FFFDF5" cx="64" cy="80" r="2"/>
+<circle fill="#FFFDF5" cx="155" cy="27" r="1.6"/>
+<circle fill="#FFFDF5" cx="225" cy="43" r="2"/>
+<path fill="#FFFFFF4A" d="M0 97Q39 73 86 99T179 95Q204 75 240 86V120H0Z"/>
+<path fill="none" stroke="#FFFFFF90" stroke-width="3" d="M12 71q8 -11 13 0t14 0m153 12q4-12 12-5t12-5M39 96l6 4M192 101l5-5"/>
+</svg>
